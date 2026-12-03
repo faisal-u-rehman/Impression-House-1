@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700">
+  <defs>
+    <radialGradient id="g" cx="75%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#2e2412"/>
+      <stop offset="60%" stop-color="#111111"/>
+      <stop offset="100%" stop-color="#070707"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="700" fill="url(#g)"/>
+  <g transform="translate(960,150)">
+    <rect x="65" y="0" width="90" height="55" rx="6" fill="#c6a86b"/>
+    <rect x="85" y="55" width="50" height="30" fill="#8e733e"/>
+    <rect x="10" y="85" width="200" height="290" rx="18" fill="#181818" stroke="#c6a86b" stroke-width="3"/>
+    <rect x="34" y="135" width="152" height="175" rx="6" fill="#faf7f2"/>
+    <text x="110" y="195" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#111111" text-anchor="middle" letter-spacing="3">IMPRESSION</text>
+    <text x="110" y="216" font-family="Georgia, serif" font-size="11" fill="#a68649" text-anchor="middle" letter-spacing="4">HOUSE</text>
+    <line x1="65" y1="232" x2="155" y2="232" stroke="#c6a86b" stroke-width="1.5"/>
+    <text x="110" y="258" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#111111" text-anchor="middle">OUD SOVEREIGN</text>
+    <text x="110" y="282" font-family="sans-serif" font-size="10" fill="#666666" text-anchor="middle">EXTRAIT DE PARFUM</text>
+  </g>
+</svg>
